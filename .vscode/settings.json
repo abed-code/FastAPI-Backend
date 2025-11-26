@@ -1,0 +1,12 @@
+{
+  "python.analysis.extraPaths": [
+    "./.venv/lib/python3.11/site-packages"
+  ],
+  "python.linting.pylintEnabled": true,
+  "python.defaultInterpreterPath": ".venv/bin/python",
+  "python.languageServer": "None",
+  "python.analysis.typeCheckingMode": "basic",
+  "python.analysis.autoImportCompletions": true,
+  "python.analysis.diagnosticMode": "workspace"
+}
+
